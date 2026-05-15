@@ -1,0 +1,213 @@
+[
+  {
+    "id": "prod_2",
+    "name": "Live Edge Walnut Coffee Table",
+    "slug": "live-edge-walnut-coffee-table",
+    "description": "Sustainably sourced black walnut with a natural live edge. This centerpiece brings the raw beauty of the forest into your living room. Finished with organic oils to preserve the wood's soul.",
+    "shortDescription": "Natural black walnut centerpiece",
+    "priceInCents": 85000,
+    "compareAtPriceInCents": 95000,
+    "images": [
+      "/images/products/live-edge-coffee-table-1.jpg",
+      "/images/products/live-edge-coffee-table-2.jpg"
+    ],
+    "categoryId": "tables",
+    "stock": 5,
+    "isActive": true,
+    "isFeatured": true,
+    "tags": [
+      "walnut",
+      "live edge",
+      "table"
+    ],
+    "createdAt": "2024-01-02T12:00:00Z",
+    "updatedAt": "2024-01-02T12:00:00Z",
+    "category": "tables"
+  },
+  {
+    "id": "prod_3",
+    "name": "Round Oak Pedestal Table",
+    "slug": "round-oak-pedestal-table",
+    "description": "An elegant oak pedestal table that fits perfectly in breakfast nooks or small dining areas. The solid oak construction ensures this heirloom piece will last for generations.",
+    "shortDescription": "Elegant solid oak dining piece",
+    "priceInCents": 45000,
+    "compareAtPriceInCents": null,
+    "images": [
+      "/images/products/pedestal-table-1.jpg"
+    ],
+    "categoryId": "tables",
+    "stock": 8,
+    "isActive": true,
+    "isFeatured": true,
+    "tags": [
+      "oak",
+      "pedestal",
+      "dining"
+    ],
+    "createdAt": "2024-01-03T12:00:00Z",
+    "updatedAt": "2024-01-03T12:00:00Z",
+    "category": "tables"
+  },
+  {
+    "id": "prod_4",
+    "name": "Hand-Carved Mandala Wall Art",
+    "slug": "hand-carved-mandala-wall-art",
+    "description": "Intricate mandala patterns hand-carved into premium cedar. This meditative piece adds texture and spiritual depth to your home's sanctuary.",
+    "shortDescription": "Intricate cedar carving for your sanctuary",
+    "priceInCents": 18500,
+    "compareAtPriceInCents": 21000,
+    "images": [
+      "/images/products/mandala-wall-art-1.jpg"
+    ],
+    "categoryId": "decor",
+    "stock": 15,
+    "isActive": true,
+    "isFeatured": true,
+    "tags": [
+      "cedar",
+      "carving",
+      "mandala"
+    ],
+    "createdAt": "2024-01-04T12:00:00Z",
+    "updatedAt": "2024-01-04T12:00:00Z",
+    "category": "decor"
+  },
+  {
+    "id": "prod_5",
+    "name": "Modern Phone & Tablet Stand",
+    "slug": "modern-phone-tablet-stand",
+    "description": "A sleek, minimalist stand for your digital life. Handcrafted from bamboo, it provides the perfect angle for video calls or reading while maintaining an organic aesthetic.",
+    "shortDescription": "Minimalist bamboo digital companion",
+    "priceInCents": 4500,
+    "compareAtPriceInCents": null,
+    "images": [
+      "/images/products/phone-stand-1.jpg"
+    ],
+    "categoryId": "crafts",
+    "stock": 45,
+    "isActive": true,
+    "isFeatured": false,
+    "tags": [
+      "bamboo",
+      "modern",
+      "office"
+    ],
+    "createdAt": "2024-01-05T12:00:00Z",
+    "updatedAt": "2024-01-05T12:00:00Z",
+    "category": "crafts"
+  },
+  {
+    "id": "prod_6",
+    "name": "Premium Cutting Board Set",
+    "slug": "premium-cutting-board-set",
+    "description": "A trio of end-grain maple cutting boards. Gentle on your knives and beautiful on your counter. Each board is treated with food-safe mineral oil.",
+    "shortDescription": "Artisanal end-grain maple trio",
+    "priceInCents": 14500,
+    "compareAtPriceInCents": 17500,
+    "images": [
+      "/images/products/cutting-board-set-1.jpg"
+    ],
+    "categoryId": "crafts",
+    "stock": 20,
+    "isActive": true,
+    "isFeatured": false,
+    "tags": [
+      "maple",
+      "kitchen",
+      "cutting board"
+    ],
+    "createdAt": "2024-01-06T12:00:00Z",
+    "updatedAt": "2024-01-06T12:00:00Z",
+    "category": "crafts"
+  },
+  {
+    "id": "prod_7",
+    "name": "Artisan Jewelry Box",
+    "slug": "artisan-jewelry-box",
+    "description": "Keep your treasures safe in this velvet-lined cherry wood box. Features handcrafted joinery and a silk-smooth finish that invites touch.",
+    "shortDescription": "Handcrafted cherry wood treasure box",
+    "priceInCents": 9500,
+    "compareAtPriceInCents": null,
+    "images": [
+      "/images/products/jewelry-box-1.jpg"
+    ],
+    "categoryId": "decor",
+    "stock": 10,
+    "isActive": true,
+    "isFeatured": false,
+    "tags": [
+      "cherry",
+      "jewelry",
+      "storage"
+    ],
+    "createdAt": "2024-01-07T12:00:00Z",
+    "updatedAt": "2024-01-07T12:00:00Z",
+    "category": "decor"
+  },
+  {
+    "id": "prod_8",
+    "name": "Minimalist Oak Clock",
+    "slug": "minimalist-oak-clock",
+    "description": "Pure form meets function. This clock features a solid white oak face with silent sweep movement. A perfect addition to a modern, quiet home.",
+    "shortDescription": "Silent solid oak timekeeper",
+    "priceInCents": 8500,
+    "compareAtPriceInCents": 11000,
+    "images": [
+      "/images/products/minimalist-oak-clock-1.jpg"
+    ],
+    "categoryId": "clocks",
+    "stock": 25,
+    "isActive": true,
+    "isFeatured": false,
+    "tags": [
+      "oak",
+      "minimalist",
+      "clock"
+    ],
+    "createdAt": "2024-01-08T12:00:00Z",
+    "updatedAt": "2024-01-08T12:00:00Z",
+    "category": "clocks"
+  },
+  {
+    "id": "0015",
+    "name": "This site was created by Noah",
+    "slug": "this-site-was-created-by-noah",
+    "description": "This is my product",
+    "shortDescription": "This is my product",
+    "priceInCents": 12000,
+    "compareAtPriceInCents": 22200,
+    "images": [
+      "/placeholder.svg"
+    ],
+    "categoryId": "decor",
+    "category": "decor",
+    "tags": [],
+    "stock": 20,
+    "isActive": true,
+    "isFeatured": true,
+    "supplierUrl": "",
+    "supplierPrice": 250,
+    "updatedAt": "2026-01-31T16:14:49.500Z",
+    "createdAt": "2026-01-31T16:14:49.500Z"
+  },
+  {
+    "id": "prod_1778870997664",
+    "name": "My Logo ",
+    "slug": "my-logo",
+    "description": "My sites logo",
+    "shortDescription": "My sites logo",
+    "priceInCents": 500000,
+    "images": [
+      "/images/products/1778870935409-646039934-WhatsAppImage2026-05-15at9.52.38PM.jpeg"
+    ],
+    "categoryId": "crafts",
+    "category": "crafts",
+    "tags": [],
+    "stock": 1,
+    "isActive": true,
+    "isFeatured": false,
+    "supplierUrl": "",
+    "updatedAt": "2026-05-15T18:51:14.748Z",
+    "createdAt": "2026-05-15T18:49:57.866Z"
+  }
+]

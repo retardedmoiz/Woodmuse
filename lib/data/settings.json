@@ -1,0 +1,20 @@
+{
+  "storeName": "zahid",
+  "storeEmail": "hello@woodmuse.com",
+  "storeDescription": "Premium handcrafted wooden home décor and furniture.",
+  "currency": "usd",
+  "timezone": "pst",
+  "notifications": {
+    "newOrder": true,
+    "lowStock": true,
+    "customerMessages": true,
+    "weeklyReports": true
+  },
+  "freeShippingThreshold": 1000,
+  "shippingCost": 150,
+  "security": {
+    "twoFactor": true,
+    "sessionTimeout": true,
+    "loginNotifications": true
+  }
+}
